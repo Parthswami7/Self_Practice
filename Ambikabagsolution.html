@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" />
+
+    <!-- My CSS -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Font Awesome -->
+    <script src="https://kit.fontawesome.com/996973c893.js"></script>
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Baloo+Tamma+2:wght@400;500;600;700;800&family=Roboto+Slab:wght@200;400;600;900&display=swap"
+        rel="stylesheet" />
+
+    <title>Ambika bag Solution</title>
+</head>
+
+    <style>
+        /* Animation code */
+        @keyframes float {
+            0% {
+                background-color: red;
+                transform: translate(0, 0);
+            }
+
+            25% {
+                background-color: yellow;
+                transform: translate(100px, -40px);
+            }
+
+            50% {
+                background-color: chartreuse;
+                transform: translate(0, 0);
+            }
+
+            75% {
+                background-color: orange;
+                transform: translate(-100px, -40px);
+            }
+
+            100% {
+                background-color: cadetblue;
+                transform: translate(0, 0);
+            }
+        }
+
+        /* Animated div */
+        .animated-box {
+            width: 250px;
+            height: 100px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+            font-size: 18px;
+            color: white;
+            border-radius: 12px;
+            animation: floatBounce 5s infinite ease-in-out;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        fieldset {
+            margin-top: 20px;
+            padding: 15px;
+        }
+    </style>
+
+    <link href="style1.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body>
+    <!-- About Section -->
+    <div id="about" class="container about p-5">
+        <div class="row">
+            <div class="col-6">
+                <img src="about_img.svg" class="img-fluid" onerror="this.style.display='none'; 
+                              document.getElementById('imgError').style.display='block';">
+                            <p id="imgError" style="display:none; color:red;">
+                                Error occurred<br>
+                                Error Code: 404
+                            </p>
+            </div>
+    
+            <div class="col-6 pl-25 pt-10 pb-300 text-white">
+                <h3 class="text-warning">About This website:</h3>
+                <h1 class="m-heading">A little bit about This website</h1>
+    
+                <p style="color: black;">
+                    <b class="text-warning">Ambika bag Solution</b>Is on a mission to make india a green and clean country. And for that We have set up an Factory of Non-woven Bag. There we manufacture and Print Non-woven Bag.
+                    <b class="text-warning">The type of bags we print are: <br><br>
+                    (i) Single-colour Printing Bag<br><br>
+                    (ii) Double-colour Printing Bag<br><br>
+                    (iii) Triple-colour Printing Bag</b>.
+                </p>
+    
+                <br />
+    
+                <button class="btn btn-outline-warning">Learn More</button>
+            </div>
+        </div>
+    </div>
+    <h1>Welcome to Ambika Bag Solution</h1>
+
+    <!-- Form Section -->
+    <form>
+        <fieldset>
+            <legend>Printing Bag Selection</legend>
+            <label><input type="checkbox" value="1 color printing"> Single color printing</label><br>
+            <label><input type="checkbox" value="2 color printing"> Double-colour printing</label><br>
+            <label><input type="checkbox" value="3 color printing"> Triple-colour printing</label><br><br>
+
+            <button type="submit">Submit</button>
+        </fieldset>
+    </form>
+
+    <!-- Product List -->
+    <h2>Our Products</h2>
+    <ul>
+        <li>Single-colour Carrybag</li>
+        <li>Double-colour printed Carrybag</li>
+        <li>Triple-colour printed Carrybag</li>
+    </ul>
+
+    <p>Contact Us at: 8432051000, 8432351000</p>
+    <p>Address: Mehanto ki kothi, Kanwarpura Road, Sikar, Rajasthan</p>
+</body>
+
+</html>
